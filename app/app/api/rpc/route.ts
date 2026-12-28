@@ -1,6 +1,8 @@
 import { NextRequest, NextResponse } from "next/server";
 
-const ARC_RPC = "https://rpc.testnet.arc.network";
+import { arcTestnet } from "@/lib/chain";
+
+const ARC_RPC = arcTestnet.rpcUrls.default.http[0];
 const TTL_MS = 5000;      // per-call cache
 const SPACING_MS = 400;   // gap between upstream requests (Arc rate-limits bursts)
 

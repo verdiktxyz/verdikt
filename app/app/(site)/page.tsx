@@ -203,7 +203,7 @@ export default function Landing() {
 <h2>Inspect the prototype</h2>
 <p>Each competition has its own prize vault. The prototype uses test USDC on Arc Testnet, chain ID 5042002. The repository documents a two-of-three signing demo and an internal review of an earlier contract version.</p>
 <div className="actions"><a className="btn primary" href="/app">Try the testnet app →</a><a className="btn" href="https://github.com/verdiktxyz/verdikt/tree/10329eb69dc27bfbb0268a32b58d1d3066ce9d83/contracts">Read the contracts ↗</a></div>
-<p className="refs"><a href="https://testnet.arcscan.app/address/0x29e46eF9C3E2DE095F1Cfe11a3cdD851aA5a2103">Factory configured in the app ↗</a> · <a href="https://testnet.arcscan.app/address/0x5EbeC44aF0E4EdCbB6Dc43bec32a262A0BadCF81">Historical demo vault ↗</a></p>
+<p className="refs"><a href="https://explorer.testnet.arc.io/address/0x29e46eF9C3E2DE095F1Cfe11a3cdD851aA5a2103">Factory configured in the app ↗</a> · <a href="https://explorer.testnet.arc.io/address/0x5EbeC44aF0E4EdCbB6Dc43bec32a262A0BadCF81">Historical demo vault ↗</a></p>
 </div>
 <section id="roadmap">
           <div className="label">09　/　Pilot roadmap</div>

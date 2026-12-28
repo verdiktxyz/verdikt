@@ -86,15 +86,15 @@ Key mechanics:
 **Arc Testnet** (chain 5042002):
 
 - **Factory configured in [the app](app/lib/factory.ts)** —
-  [`0x29e46eF9C3E2DE095F1Cfe11a3cdD851aA5a2103`](https://testnet.arcscan.app/address/0x29e46eF9C3E2DE095F1Cfe11a3cdD851aA5a2103).
+  [`0x29e46eF9C3E2DE095F1Cfe11a3cdD851aA5a2103`](https://explorer.testnet.arc.io/address/0x29e46eF9C3E2DE095F1Cfe11a3cdD851aA5a2103).
   Verify the network and address before signing. Use test assets only.
 - Historically documented factory:
-  [`0xd01F9Fda58f6AecD303664E4f320152f077810c2`](https://testnet.arcscan.app/address/0xd01F9Fda58f6AecD303664E4f320152f077810c2)
+  [`0xd01F9Fda58f6AecD303664E4f320152f077810c2`](https://explorer.testnet.arc.io/address/0xd01F9Fda58f6AecD303664E4f320152f077810c2)
 - Example tournament vault (the one from the demo video):
-  [`0x5EbeC44aF0E4EdCbB6Dc43bec32a262A0BadCF81`](https://testnet.arcscan.app/address/0x5EbeC44aF0E4EdCbB6Dc43bec32a262A0BadCF81)
+  [`0x5EbeC44aF0E4EdCbB6Dc43bec32a262A0BadCF81`](https://explorer.testnet.arc.io/address/0x5EbeC44aF0E4EdCbB6Dc43bec32a262A0BadCF81)
 - Earlier standalone deployments (pre-factory, kept for history):
-  [`0xbCAce0C49cf272786005217BbE457196F73AB628`](https://testnet.arcscan.app/address/0xbCAce0C49cf272786005217BbE457196F73AB628) ·
-  [`0x12e780a6636Ca12520D5eF6e8933632877FdF453`](https://testnet.arcscan.app/address/0x12e780a6636Ca12520D5eF6e8933632877FdF453)
+  [`0xbCAce0C49cf272786005217BbE457196F73AB628`](https://explorer.testnet.arc.io/address/0xbCAce0C49cf272786005217BbE457196F73AB628) ·
+  [`0x12e780a6636Ca12520D5eF6e8933632877FdF453`](https://explorer.testnet.arc.io/address/0x12e780a6636Ca12520D5eF6e8933632877FdF453)
 
 ## Repository layout
 
